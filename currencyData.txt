@@ -36,7 +36,7 @@ Pakistani Rupee	2.706599	0.369467
 Philippine Peso	0.711582	1.405319
 Polish Zloty	0.057366	17.432049
 Qatari Riyal	0.044394	22.525477
-Romanian New Leu   0.060469	16.537376
+Romanian New Leu	0.060469	16.537376
 Russian Ruble	0.750065	1.333218
 Saudi Arabian Riyal	0.045736	21.864729
 Singapore Dollar	0.017118	58.419649
